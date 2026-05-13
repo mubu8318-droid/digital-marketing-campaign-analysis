@@ -4,10 +4,10 @@ Excel-based marketing campaign performance analysis using descriptive statistics
 Project Overview
 
 This project analyzes digital marketing campaign performance using Excel-based analytical techniques including:
-Descriptive Statistics
-IQR Outlier Detection
-Pivot Table Analysis
-Conversion Rate Evaluation
+#Descriptive Statistics
+#IQR Outlier Detection
+#Pivot Table Analysis
+#Conversion Rate Evaluation
 Objectives
 Analyze campaign effectiveness
 Compare course-wise performance
